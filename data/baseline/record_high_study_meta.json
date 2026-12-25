@@ -1,0 +1,21 @@
+{
+  "baseline_cutoff_utc": "2026-12-23",
+  "no_same_day_dip_after_first_break": [
+    "2017-10-12",
+    "2017-10-14",
+    "2017-10-31",
+    "2020-12-17",
+    "2024-12-15"
+  ],
+  "same_day_dip_after_high_count": 67,
+  "bitstamp_counterexample": {
+    "exchange": "Bitstamp BTC/USD",
+    "date_utc": "2017-05-01",
+    "breakout_minute_utc": "14:13 UTC",
+    "old_intraday_high_usd": "1374.00",
+    "breakout_minute_high_usd": "1378.01",
+    "breakout_minute_low_usd": "1374.00",
+    "subsequent_low_through_2026_12_23_usd": "1375.03",
+    "daily_test_2017_onward_returned": "135/137 (exceptions: 2017-05-01 and 2017-05-02; both dipped intraday on the breakout day)"
+  }
+}

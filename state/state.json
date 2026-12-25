@@ -1,0 +1,13 @@
+{
+  "extra_same_day_dip": {},
+  "last_closed_day_utc": "2026-12-24",
+  "last_run_utc": "2026-12-25T03:06:45.954807Z",
+  "pack_number": 1,
+  "posture_code": "POST_ATH_DEEP_DRAWDOWN",
+  "sources_ok": {
+    "binance_vision_metrics": true,
+    "okx_funding_proxy": true,
+    "okx_oi_proxy": true,
+    "spot": true
+  }
+}
