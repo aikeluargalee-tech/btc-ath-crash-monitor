@@ -3,6 +3,7 @@
 Automated, zero-key **Bitcoin (`BTC/USDT`) ATH & Crash Risk Monitor** and **Return-Below-Previous-ATH Tracker** hosted on GitHub Actions + GitHub Pages.
 
 - **Live Dashboard:** [https://aikeluargalee-tech.github.io/btc-ath-crash-monitor/](https://aikeluargalee-tech.github.io/btc-ath-crash-monitor/)
+- **Complete Research Paper:** [`docs/P23.2-BTC-ATH-Crash-Complete-Paper.md`](docs/P23.2-BTC-ATH-Crash-Complete-Paper.md)
 - **Manual Refresh:** [Run GitHub Actions Workflow](https://github.com/aikeluargalee-tech/btc-ath-crash-monitor/actions/workflows/ath_monitor.yml)
 - **Public JSON Snapshot:** [`docs/data/latest.json`](docs/data/latest.json)
 - **Schedule:** Daily at `00:10 UTC | 08:10 SGT` (after UTC daily candle close)
