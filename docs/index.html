@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
-  <title>BTC ATH &amp; Crash Monitor — Pack #1</title>
+  <title>BTC ATH &amp; Crash Monitor — Pack #2</title>
   <style>
     :root {
       color-scheme: dark;
@@ -436,8 +436,8 @@
         <div class="subtitle">Dual-Study Risk Dashboard · Binance BTC/USDT Spot (Closed UTC Candles) + Live Browser Ticker</div>
       </div>
       <div class="header-actions">
-        <span class="pill" aria-label="Snapshot pack number"><strong>Pack #1</strong></span>
-        <span class="ts mono">2026-12-25 03:06 UTC | 2026-12-25 11:06 SGT</span>
+        <span class="pill" aria-label="Snapshot pack number"><strong>Pack #2</strong></span>
+        <span class="ts mono">2026-12-25 03:07 UTC | 2026-12-25 11:07 SGT</span>
         <button type="button" class="btn-secondary" id="refresh-spot-btn">Refresh Spot</button>
         <span class="copy">
           <button type="button" class="copy-button" command="--copy" commandfor="data-packet">
@@ -500,7 +500,7 @@
 
     <section class="card" aria-label="Public feed health">
       <div class="kpi-label">Public Feed Health (Keyless, Zero fapi.binance.com)</div>
-      <div class="pills"><span class="pill feed-ok">✓ Spot (data-api.binance.vision)</span><span class="pill feed-ok">✓ Binance Vision Futures OI</span><span class="pill feed-ok">✓ OKX OI Proxy</span><span class="pill feed-ok">✓ OKX 8H Funding Proxy</span></div>
+      <div class="pills"><span class="pill feed-ok">✓ Spot (data-api.binance.vision (up_to_date))</span><span class="pill feed-ok">✓ Binance Vision Futures OI</span><span class="pill feed-ok">✓ OKX OI Proxy</span><span class="pill feed-ok">✓ OKX 8H Funding Proxy</span></div>
     </section>
 
     <section class="card" aria-label="180-day price and pivot chart">
@@ -557,7 +557,7 @@
 
     <section aria-label="Copyable AI data packet">
       <details class="packet-box">
-        <summary>Preview AI Data Packet (Pack #1 — Markdown + Compact JSON)</summary>
+        <summary>Preview AI Data Packet (Pack #2 — Markdown + Compact JSON)</summary>
         <pre tabindex="0" class="packet-pre"><code id="data-packet">You are reviewing a live BTC/USDT ATH &amp; Crash Monitor Data Packet (risk-monitoring framework, NOT a validated auto-sell strategy).
 Rules for your analysis:
 - Display all timestamps strictly in UTC and SGT (UTC+8). Never use generic &#x27;local&#x27; time or other timezones.
@@ -571,10 +571,10 @@ Suggested Interactive Q&amp;A Tasks:
 3. Compare current OI/funding context against the audited historical peak ($12.77B on 2025-10-05) and base rates.
 4. Outline key risks to avoid (hindsight bias, premature selling/chasing, &gt;1-year wait risk) and what to ask next.
 
---- BTC ATH &amp; CRASH MONITOR DATA PACKET (Pack #1) ---
-Pack: Pack #1
-Snapshot Time: 2026-12-25 03:06 UTC | 2026-12-25 11:06 SGT
-Copied At: 2026-12-25 03:06 UTC | 2026-12-25 11:06 SGT (updated on copy)
+--- BTC ATH &amp; CRASH MONITOR DATA PACKET (Pack #2) ---
+Pack: Pack #2
+Snapshot Time: 2026-12-25 03:07 UTC | 2026-12-25 11:07 SGT
+Copied At: 2026-12-25 03:07 UTC | 2026-12-25 11:07 SGT (updated on copy)
 Intraday Live Spot (Browser): DATA UNAVAILABLE — using closed UTC daily candle
 Next Scheduled Run: 2026-12-26 00:10 UTC | 2026-12-26 08:10 SGT
 Last Closed Daily Candle (UTC): 2026-12-24 | Total Days: 3417
@@ -593,11 +593,11 @@ Key Levels &amp; Cycle State:
 
 Derivatives Context:
 - Binance Vision Futures OI (daily archive): Peak $5.55B (118,240 BTC) on 2026-12-23 UTC (-56.5% vs hist peak $12.77B on 2025-10-05)
-- OKX BTC-USDT-SWAP OI (proxy): $1.65B (33,608 BTC, 24h -2.21%) on 2026-12-24 UTC
+- OKX BTC-USDT-SWAP OI (proxy): $1.66B (33,630 BTC, 24h -2.05%) on 2026-12-24 UTC
 - OKX 8H Funding (proxy): +0.0021%/8h (positive=True) at 2026-12-25T00:00:00Z
 
 Feed Health:
-- Spot (data-api.binance.vision): OK (last=2026-12-24, +1 new)
+- Spot (data-api.binance.vision (up_to_date)): OK (last=2026-12-24, +0 new)
 - Binance Vision Futures Metrics: OK
 - OKX OI Proxy: OK | OKX Funding Proxy: OK
 
@@ -631,11 +631,11 @@ Audited Historical Baselines (2017-08-17 to 2026-12-23 UTC):
 machine_snapshot_json:
 ```json
 {
-  &quot;pack_number&quot;: 1,
-  &quot;snapshot_utc&quot;: &quot;2026-12-25T03:06:45.954807Z&quot;,
-  &quot;snapshot_dual&quot;: &quot;2026-12-25 03:06 UTC | 2026-12-25 11:06 SGT&quot;,
+  &quot;pack_number&quot;: 2,
+  &quot;snapshot_utc&quot;: &quot;2026-12-25T03:07:55.862811Z&quot;,
+  &quot;snapshot_dual&quot;: &quot;2026-12-25 03:07 UTC | 2026-12-25 11:07 SGT&quot;,
   &quot;last_closed_day_utc&quot;: &quot;2026-12-24&quot;,
-  &quot;spot_source&quot;: &quot;data-api.binance.vision&quot;,
+  &quot;spot_source&quot;: &quot;data-api.binance.vision (up_to_date)&quot;,
   &quot;posture_code&quot;: &quot;POST_ATH_DEEP_DRAWDOWN&quot;,
   &quot;latest_close&quot;: 49212.94,
   &quot;daily_change_pct&quot;: 4.557753,
@@ -668,8 +668,8 @@ machine_snapshot_json:
   &quot;derivatives&quot;: {
     &quot;binance_vision_oi_date&quot;: &quot;2026-12-23&quot;,
     &quot;binance_vision_peak_oi_usdt&quot;: 5554393032.6016,
-    &quot;okx_oi_usd&quot;: 1654950593.9691074,
-    &quot;okx_oi_coin_btc&quot;: 33607.56150000015,
+    &quot;okx_oi_usd&quot;: 1657783072.9214373,
+    &quot;okx_oi_coin_btc&quot;: 33630.04690000015,
     &quot;okx_funding_8h_pct&quot;: 0.002103,
     &quot;okx_funding_positive&quot;: true
   },
@@ -730,7 +730,7 @@ machine_snapshot_json:
   </div>
 
   <script>
-    const CFG = {"athHigh": 126199.63, "priorCycleAth": 69000.0, "closedClose": 49212.94, "lastClosedDay": "2026-12-24", "snapshotDual": "2026-12-25 03:06 UTC | 2026-12-25 11:06 SGT"};
+    const CFG = {"athHigh": 126199.63, "priorCycleAth": 69000.0, "closedClose": 49212.94, "lastClosedDay": "2026-12-24", "snapshotDual": "2026-12-25 03:07 UTC | 2026-12-25 11:07 SGT"};
     const timers = new WeakMap();
     let lastMessage = '';
     let liveSpotState = null;

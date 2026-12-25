@@ -7503,10 +7503,10 @@
     "total_days": 3416
   },
   "evaluated_at": {
-    "dual": "2026-12-25 03:06 UTC | 2026-12-25 11:06 SGT",
-    "iso_utc": "2026-12-25T03:06:45.954807Z",
-    "sgt": "2026-12-25 11:06 SGT",
-    "utc": "2026-12-25 03:06 UTC"
+    "dual": "2026-12-25 03:07 UTC | 2026-12-25 11:07 SGT",
+    "iso_utc": "2026-12-25T03:07:55.862811Z",
+    "sgt": "2026-12-25 11:07 SGT",
+    "utc": "2026-12-25 03:07 UTC"
   },
   "feeds": {
     "binance_vision_metrics_ok": true,
@@ -7515,11 +7515,11 @@
     "spot": {
       "error": null,
       "last_day": "2026-12-24",
-      "new_days_added": 1,
+      "new_days_added": 0,
       "offline": false,
       "ok": true,
-      "previous_last_day": "2026-12-23",
-      "source": "data-api.binance.vision",
+      "previous_last_day": "2026-12-24",
+      "source": "data-api.binance.vision (up_to_date)",
       "total_days": 3417
     }
   },
@@ -9181,12 +9181,12 @@
         "latest_funding_pct": 0.002103,
         "latest_funding_rate": "0.0000210254008487",
         "latest_funding_time_utc": "2026-12-25T00:00:00Z",
-        "oi_change_24h_pct": -2.2132,
-        "oi_coin_btc": "33607.5615000001518",
+        "oi_change_24h_pct": -2.0458,
+        "oi_coin_btc": "33630.046900000149",
         "oi_date_utc": "2026-12-24",
         "oi_ok": true,
         "oi_prev_usd": "1692406538.68089852938325",
-        "oi_usd": "1654950593.96910747514812",
+        "oi_usd": "1657783072.9214373449103",
         "ok": true,
         "source": "OKX BTC-USDT-SWAP (proxy)"
       }
@@ -9656,7 +9656,7 @@
     "sgt": "2026-12-26 08:10 SGT",
     "utc": "2026-12-26 00:10 UTC"
   },
-  "pack_number": 1,
+  "pack_number": 2,
   "return_study": {
     "bitstamp_counterexample": {
       "breakout_minute_high_usd": "1378.01",
