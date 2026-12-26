@@ -1,8 +1,8 @@
 {
   "extra_same_day_dip": {},
-  "last_closed_day_utc": "2026-12-24",
-  "last_run_utc": "2026-12-25T03:07:55.862811Z",
-  "pack_number": 2,
+  "last_closed_day_utc": "2026-12-25",
+  "last_run_utc": "2026-12-26T05:42:56.270795Z",
+  "pack_number": 3,
   "posture_code": "POST_ATH_DEEP_DRAWDOWN",
   "sources_ok": {
     "binance_vision_metrics": true,
