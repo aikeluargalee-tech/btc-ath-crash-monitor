@@ -9,19 +9,19 @@ Automated, zero-key **Bitcoin (`BTC/USDT`) ATH & Crash Risk Monitor** and **Retu
 - **Schedule:** Daily at `00:10 UTC | 08:10 SGT` (after UTC daily candle close)
 
 <!-- LIVE_STATUS_START -->
-## Live Status — `Pack #6` (`DEEP DRAWDOWN (≥50%)`)
+## Live Status — `Pack #7` (`DEEP DRAWDOWN (≥50%)`)
 
 | Metric | Value |
 | :--- | :--- |
-| **Pack #** | **`Pack #6`** |
-| **Updated** | `2026-12-29 06:58 UTC | 2026-12-29 14:58 SGT` |
-| **Next Scheduled Update** | `2026-12-30 00:10 UTC | 2026-12-30 08:10 SGT` ([Run manually](https://github.com/aikeluargalee-tech/btc-ath-crash-monitor/actions/workflows/ath_monitor.yml)) |
-| **Closed UTC Daily Spot** | **`$49,024.35`** (`2026-12-28 UTC`, `-0.52%`) |
-| **Standing ATH** | `$126,199.63` (`2025-10-06 UTC`, `448d` ago · now `−61.15%`) |
+| **Pack #** | **`Pack #7`** |
+| **Updated** | `2026-12-30 06:06 UTC | 2026-12-30 14:06 SGT` |
+| **Next Scheduled Update** | `2026-12-31 00:10 UTC | 2026-12-31 08:10 SGT` ([Run manually](https://github.com/aikeluargalee-tech/btc-ath-crash-monitor/actions/workflows/ath_monitor.yml)) |
+| **Closed UTC Daily Spot** | **`$48,074.98`** (`2026-12-29 UTC`, `-1.94%`) |
+| **Standing ATH** | `$126,199.63` (`2025-10-06 UTC`, `449d` ago · now `−61.91%`) |
 | **Post-ATH Trough** | `$40,832.87` (`2026-12-05 UTC` · `−40.82%` vs `$69,000`) |
 | **Rule 1 (10-Day Timer)** | `STANDBY` (−10% close `$112,192.69` · −17% low `$104,745.69`) |
 | **Return Below Prior ATH** | `106/106` Binance UTC days (`95/106` in 21d · `0` pending) |
-| **Derivatives Context** | BV Daily OI: `$5.81B` (2026-12-28) · OKX Proxy: OI `$1.64B` · FR `+0.0044%/8h` |
+| **Derivatives Context** | BV Daily OI: `$5.81B` (2026-12-28) · OKX Proxy: OI `$1.62B` · FR `+0.0061%/8h` |
 | **Feed Status** | Spot (`data-api.binance.vision`): `OK` · BV OI: `OK` · OKX: `OK` |
 <!-- LIVE_STATUS_END -->
 
