@@ -1,62 +1,62 @@
 {
   "schema_version": "1.0.0",
-  "pack_number": 9,
+  "pack_number": 10,
   "evaluated_at": {
-    "utc": "2027-01-01 06:40 UTC",
-    "sgt": "2027-01-01 14:40 SGT",
-    "dual": "2027-01-01 06:40 UTC | 2027-01-01 14:40 SGT",
-    "iso_utc": "2027-01-01T06:40:35.276572Z"
+    "utc": "2027-01-02 05:56 UTC",
+    "sgt": "2027-01-02 13:56 SGT",
+    "dual": "2027-01-02 05:56 UTC | 2027-01-02 13:56 SGT",
+    "iso_utc": "2027-01-02T05:56:37.141833Z"
   },
   "next_scheduled_run": {
-    "utc": "2027-01-02 00:10 UTC",
-    "sgt": "2027-01-02 08:10 SGT",
-    "dual": "2027-01-02 00:10 UTC | 2027-01-02 08:10 SGT",
-    "iso_utc": "2027-01-02T00:10:00Z"
+    "utc": "2027-01-03 00:10 UTC",
+    "sgt": "2027-01-03 08:10 SGT",
+    "dual": "2027-01-03 00:10 UTC | 2027-01-03 08:10 SGT",
+    "iso_utc": "2027-01-03T00:10:00Z"
   },
   "feeds": {
     "spot": {
       "ok": true,
       "offline": false,
       "source": "data-api.binance.vision",
-      "previous_last_day": "2026-12-30",
+      "previous_last_day": "2026-12-31",
       "new_days_added": 1,
       "error": null,
-      "last_day": "2026-12-31",
-      "total_days": 3424
+      "last_day": "2027-01-01",
+      "total_days": 3425
     },
     "binance_vision_metrics_ok": true,
     "okx_oi_ok": true,
     "okx_funding_ok": true
   },
   "live": {
-    "latest_day_utc": "2026-12-31",
-    "latest_open": "49999.99000000",
-    "latest_high": "51691.63000000",
-    "latest_low": "48874.01000000",
-    "latest_close": "49382.95000000",
-    "daily_change_pct": -1.23406,
+    "latest_day_utc": "2027-01-01",
+    "latest_open": "49382.95000000",
+    "latest_high": "49657.06000000",
+    "latest_low": "47021.51000000",
+    "latest_close": "47381.01000000",
+    "daily_change_pct": -4.053909,
     "ath_day_utc": "2025-10-06",
     "ath_high": "126199.63000000",
     "ath_close": "124658.54000000",
     "ath_prior_high": "125708.42000000",
-    "drawdown_from_ath_close_pct": 60.86918,
-    "drawdown_from_ath_low_pct": 61.272462,
-    "pct_to_ath": 155.55304,
-    "days_since_ath": 451,
+    "drawdown_from_ath_close_pct": 62.455508,
+    "drawdown_from_ath_low_pct": 62.740374,
+    "pct_to_ath": 166.350654,
+    "days_since_ath": 452,
     "prior_cycle_ath_day": "2021-11-10",
     "prior_cycle_ath_usd": "69000.00",
-    "latest_vs_prior_cycle_ath_pct": -28.430507,
+    "latest_vs_prior_cycle_ath_pct": -31.33187,
     "post_ath_low": "40832.87000000",
     "post_ath_low_date": "2026-12-05",
     "post_ath_max_drawdown_pct": 67.644224,
     "breach_below_prior_cycle_pct": 40.821928,
     "first_below_prior_cycle_22_date": "2026-12-03",
     "cycle_day500_date": "2027-02-18",
-    "days_to_day500": 49,
+    "days_to_day500": 48,
     "new_ath_since_audit_cutoff": [],
     "rule1_timer": {
       "active": false,
-      "days_elapsed": 451,
+      "days_elapsed": 452,
       "window_days": 10,
       "anchor_day": "2025-10-06",
       "anchor_high": "126199.63000000",
@@ -109,7 +109,7 @@
     "unconfirmed_candidate_peak": {
       "day": "2026-12-31",
       "high": "51691.63000000",
-      "days_until_confirmed": 25,
+      "days_until_confirmed": 24,
       "is_record": false
     },
     "active_4pct_orders": [],
@@ -137,15 +137,15 @@
         "oi_ok": true,
         "funding_ok": true,
         "source": "OKX BTC-USDT-SWAP (proxy)",
-        "oi_usd": "1695225028.34454690456822",
-        "oi_coin_btc": "34324.0086000001398",
-        "oi_date_utc": "2026-12-31",
-        "oi_prev_usd": "1732899118.82391633576762",
-        "oi_change_24h_pct": -2.174,
-        "latest_funding_rate": "0.0000417983970998",
-        "latest_funding_pct": 0.00418,
-        "latest_funding_time_utc": "2027-01-01T00:00:00Z",
-        "funding_positive": true,
+        "oi_usd": "1593019272.7548070212294",
+        "oi_coin_btc": "33964.8474000001497",
+        "oi_date_utc": "2027-01-01",
+        "oi_prev_usd": "1742916981.08528843455536",
+        "oi_change_24h_pct": -8.6004,
+        "latest_funding_rate": "-0.0000393651081857",
+        "latest_funding_pct": -0.003937,
+        "latest_funding_time_utc": "2027-01-02T00:00:00Z",
+        "funding_positive": false,
         "error": null
       }
     },
@@ -153,7 +153,7 @@
       "code": "POST_ATH_DEEP_DRAWDOWN",
       "label": "DEEP DRAWDOWN (\u226550%)",
       "severity": "warn",
-      "summary": "Spot close $49,382.95 is \u221260.87% below the 2025-10-06 UTC ATH ($126,199.63); timer is STANDBY. Post-ATH trough $40,832.87 (2026-12-05 UTC) breached the prior cycle ATH ($69,000.00) by \u221240.82%."
+      "summary": "Spot close $47,381.01 is \u221262.46% below the 2025-10-06 UTC ATH ($126,199.63); timer is STANDBY. Post-ATH trough $40,832.87 (2026-12-05 UTC) breached the prior cycle ATH ($69,000.00) by \u221240.82%."
     },
     "rule_matrix": [
       {
@@ -162,7 +162,7 @@
         "verdict": "UNRELIABLE",
         "verdict_class": "sev-bad",
         "audit_evidence": "27/106 (25.5%) vs 358/3,224 (11.1%) other days (~2.3\u00d7 elevated risk)",
-        "live_status": "STANDBY (Day 451; last ATH 2025-10-06: D5)"
+        "live_status": "STANDBY (Day 452; last ATH 2025-10-06: D5)"
       },
       {
         "id": "R1-BOTH",
@@ -186,7 +186,7 @@
         "verdict": "PARTIAL",
         "verdict_class": "sev-warn",
         "audit_evidence": "38 pivots / 61 pairs; 25 future days needed to confirm peak",
-        "live_status": "Latest confirmed: 2026-09-21 ($87,395.67); trailing peak 2026-12-31 (25d left)"
+        "live_status": "Latest confirmed: 2026-09-21 ($87,395.67); trailing peak 2026-12-31 (24d left)"
       },
       {
         "id": "R3-FLAT",
@@ -230,15 +230,6 @@
       }
     ],
     "chart_series_180d": [
-      {
-        "d": "2026-07-05",
-        "o": 63144.01,
-        "h": 63999.0,
-        "l": 62436.59,
-        "c": 63650.0,
-        "is_pivot": false,
-        "is_ath": false
-      },
       {
         "d": "2026-07-06",
         "o": 63650.01,
@@ -1849,9 +1840,28 @@
         "c": 49382.95,
         "is_pivot": false,
         "is_ath": false
+      },
+      {
+        "d": "2027-01-01",
+        "o": 49382.95,
+        "h": 49657.06,
+        "l": 47021.51,
+        "c": 47381.01,
+        "is_pivot": false,
+        "is_ath": false
       }
     ],
     "recent_candles_30d": [
+      {
+        "day": "2027-01-01",
+        "open": "49382.95000000",
+        "high": "49657.06000000",
+        "low": "47021.51000000",
+        "close": "47381.01000000",
+        "change_pct": -4.053909,
+        "vs_ath_pct": -62.455508,
+        "is_ath": false
+      },
       {
         "day": "2026-12-31",
         "open": "49999.99000000",
@@ -2141,19 +2151,9 @@
         "change_pct": -10.319314,
         "vs_ath_pct": -58.119402,
         "is_ath": false
-      },
-      {
-        "day": "2026-12-02",
-        "open": "59696.32000000",
-        "high": "60751.05000000",
-        "low": "58800.00000000",
-        "close": "58934.83000000",
-        "change_pct": -1.275606,
-        "vs_ath_pct": -53.300315,
-        "is_ath": false
       }
     ],
-    "total_live_days": 3424
+    "total_live_days": 3425
   },
   "baseline_summary": {
     "input_days": 3341,
